@@ -1,0 +1,24 @@
+node_modules
+**/node_modules
+
+# Output
+.vercel
+**/.vercel
+dist
+**/dist
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+**/vite.config.js.timestamp-*
+**/vite.config.ts.timestamp-*
