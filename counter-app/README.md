@@ -9,6 +9,13 @@ npm install
 npm run dev
 ```
 
+## Local Docker
+
+```bash
+docker build -t solidjs-counter-app .
+docker run --rm --name solidjs-counter-app -p 3000:3000 solidjs-counter-app
+```
+
 ## Deployment
 
 ```bash
