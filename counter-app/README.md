@@ -1,6 +1,6 @@
 # Counter App
 
-Minimal SolidJS + Vite counter app with LocalStorage persistence.
+Minimal SolidJS + Vite counter app with Nano Stores state management and LocalStorage persistence.
 
 ## Development
 
